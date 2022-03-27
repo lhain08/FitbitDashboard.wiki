@@ -1,3 +1,24 @@
 # Week 1 Blog Entry
+### February 20th - February 26th
 
 Week one we spent developing our project proposal and plan of action. Each member contributed to the proposal and began considering what contributions we could each make to the project plan.
+
+# Week 2 Blog Entry
+### February 27th - March 5th
+
+Week two was devoted to project research. Most members are unfamiliar with the chosen libraries for example Dash, so a lot of time was spent learning how to use these tools.
+
+# Week 3 Blog Entry
+### March 6th - March 12th
+
+Spring break - Not a huge amount of progress but some more digging into project plan and tech stacks.
+
+# Week 4 Blog Entry
+### March 13th - March 19th
+
+Populated backlog of issues on Github. The first wave of issues for producing a basic dashboard application as well as some dev ops issues such as linting were added. We also put time into learning how to produce a quality code repository, particularly with dockerizing our application. By the end of this week we had produced the basic documents and a shell for our application including client authorization and a basic dashboard with no widgets or data.
+
+# Week 5 Blog Entry
+### March 20th - March 26th
+
+The majority of week 5 was spent on smoothing out some of the kinks with the getting started stuff and authorization process. We successfully moved our application into docker to allow for easier and more universal use, and made authorization a lot simpler by changing the redirect process from OAuth to make it more straightforward and ideally prevent users from getting a 404 error while the dashboard is booting up. Next week we will be looking into better alternatives for this process to make things even simpler for the user. We are also getting to work on some CI/CD work by attempting to add linting in the form of an Autopep8 github action. This is still a work in progress but will hopefully be completed shortly.
