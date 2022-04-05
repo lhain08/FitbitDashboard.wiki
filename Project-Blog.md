@@ -22,3 +22,8 @@ Populated backlog of issues on Github. The first wave of issues for producing a 
 ### March 20th - March 26th
 
 The majority of week 5 was spent on smoothing out some of the kinks with the getting started stuff and authorization process. We successfully moved our application into docker to allow for easier and more universal use, and made authorization a lot simpler by changing the redirect process from OAuth to make it more straightforward and ideally prevent users from getting a 404 error while the dashboard is booting up. Next week we will be looking into better alternatives for this process to make things even simpler for the user. We are also getting to work on some CI/CD work by attempting to add linting in the form of an Autopep8 github action. This is still a work in progress but will hopefully be completed shortly.
+
+# Week 6 Blog Entry
+### March 27th - April 2nd
+
+This week we started out by adding in some workflows for code factor and pytests, along with a handful of unit tests for the data manager. The data manger itself also got an update to allow for more abstract inputs and outputs using regular expressions. Once this was done, we got to work on setting up our front end a little more. We added a modal to enable users to create new widgets and select their dashboard, chart type, data type, and date range. Along with this came our first set of widgets which included the basic line and bar charts. 
